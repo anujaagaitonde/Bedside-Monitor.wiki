@@ -1,0 +1,1 @@
+Outline of the ethical consequences (the potential good/bad that can result from use of the product).
