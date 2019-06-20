@@ -1,2 +1,2 @@
-Welcome to the Bedside-Monitor wiki!
+Welcome to the LifeLine wiki!
 
