@@ -3,6 +3,7 @@
   * [Team](#team)
   * [Client](#client)
   * [Supervisor](#supervisor)
+  * [Project Gantt Chart](#project-gantt-chart)
 - [Client Meetings | Minutes](#client-meetings--minutes)
   * [01.05.19 | Introduction to the client, Miguel Hernandez, representing MF Technologies](#010519--introduction-to-the-client-miguel-hernandez-representing-mf-technologies)
     + [Participants](#participants)
@@ -85,6 +86,57 @@ A summary of each client meeting is as follows, see minutes for further detail:
 
 A meeting was held with the supervisor on 07/05/19 to discuss project requirements and ask for advice about completing each aspect of the project. Due to logistic reasons, no further meetings were held but contact was maintained over email to obtain feedback about our hackbooth material.
 
+
+## Project Gantt Chart
+
+|                                **Task / Week**                               | **29.04.2019** | **06.05.2019** | **13.05.2019** | **20.05.2019** | **27.05.2019** | **03.06.2019** | **10.06.2019** | **17.06.2019** | **24.06.2019** |
+|:------------------------------------------------------------------------:|:----------:|:----------:|:----------:|:----------:|:----------:|:----------:|:----------:|:----------:|:----------:|
+| **Firmware & Hardware**                                                      |            |            |            |            |            |            |            |            |            |
+| Research and order sensor breakout boards and measurement probes         | ////////// |            |            |            |            |            |            |            |            |
+| Test sensors                                                             |            | ////////// | ////////// |            |            |            |            |            |            |
+| Design custom PCB hat using raw chips and passive components             |            |            |            | ////////// | ////////// |            |            |            |            |
+| Order custom PCB                                                         |            |            |            |            | ////////// |            |            |            |            |
+| Develop digital filtering algorithms for each sensor signals             |            |            | ////////// | ////////// | ////////// | ////////// |            |            |            |
+| Develop algorithms for obtaining heart rate, SpO2, respiration and pulse |            |            | ////////// | ////////// | ////////// | ////////// |            |            |            |
+| Solder custom PCB                                                        |            |            |            |            |            | ////////// |            |            |            |
+| Integrate sensors with PCB using 3.5mm jacks                             |            |            |            |            |            | ////////// |            |            |            |
+| Verify and refine signal clarity and streaming latency                   |            |            |            |            |            |            | ////////// |            |            |
+| Integrate sensor data with machine learning algorithm                    |            |            |            |            |            |            | ////////// |            |            |
+| Develop bedside GUI mockup                                               |            |            |            |            |            |            | ////////// |            |            |
+| Develop Tkinter GUI to display data using matplotlib                     |            |            |            |            |            |            | ////////// | ////////// |            |
+| Integrate data with bedside GUI                                          |            |            |            |            |            |            |            | ////////// |            |
+| **Machine Learning**                                                         |            |            |            |            |            |            |            |            |            |
+| Research existing methods of AF detection                                | ////////// |            |            |            |            |            |            |            |            |
+| Find datasets comparable to the sensor data to train model               | ////////// |            |            |            |            |            |            |            |            |
+| Build shallow resnet model to detect AF                                  |            | ////////// | ////////// | ////////// | ////////// |            |            |            |            |
+| Use data wrangling to standardise dataset to train and test the model    |            |            |            | ////////// | ////////// | ////////// |            |            |            |
+| Serve model online using an azure container instance                     |            |            |            |            |            | ////////// | ////////// |            |            |
+| Integrate model onto python script and run using compute stick           |            |            |            |            |            |            |            | ////////// |            |
+| Test with random samples of AF and non-AF including sensor data          |            |            |            |            |            |            |            | ////////// | ////////// |
+| **Database**                                                                 |            |            |            |            |            |            |            |            |            |
+| Configure database                                                       | ////////// |            |            |            |            |            |            |            |            |
+| Push processed sensor data to database                                   |            |            |            |            |            | ////////// | ////////// |            |            |
+| Push critical event alerts to database                                   |            |            |            |            |            |            | ////////// |            |            |
+| Allow user configuration of database through webapp                      |            |            |            |            |            |            |            |            |            |
+| Pull sensor data to webapp                                               |            |            |            |            |            | ////////// |            |            |            |
+| Pull patient data to GUI                                                 |            |            |            |            |            |            |            | ////////// |            |
+| Webapp                                                                   |            |            |            |            |            |            |            |            |            |
+| Produce functional webapp mockup                                         |            | ////////// |            |            |            |            |            |            |            |
+| Program webapp in HTML/CSS/JavaScript according to mockup                |            |            | ////////// | ////////// |            |            |            |            |            |
+| Implement and graphing functionality for live feed and history           |            |            |            | ////////// | ////////// |            |            |            |            |
+| Implement login functionality with database                              |            |            |            |            |            | ////////// |            |            |            |
+| Configure critical event alerts                                          |            |            |            |            |            |            |            | ////////// |            |
+| **Hackbooth**                                                                |            |            |            |            |            |            |            |            |            |
+| Design and print leaflet                                                 |            |            |            |            |            |            |            | ////////// |            |
+| Design and print poster                                                  |            |            |            |            |            |            |            | ////////// |            |
+| Laser cut keychains                                                      |            |            |            |            |            |            |            |            | ////////// |
+| Produce slideshow                                                        |            |            |            |            |            |            |            |            | ////////// |
+| Prepare pitch                                                            |            |            |            |            |            |            |            |            | ////////// |
+| **Production**                                                               |            |            |            |            |            |            |            |            |            |
+| Design 3D printed case                                                   |            |            |            |            |            |            | ////////// | ////////// |            |
+| Print case                                                               |            |            |            |            |            |            |            | ////////// |            |
+| Laser cut case branding                                                  |            |            |            |            |            |            |            |            | ////////// |
+| Assemble and fully test device                                           |            |            |            |            |            |            |            | ////////// | ////////// |
 
 
 ***
