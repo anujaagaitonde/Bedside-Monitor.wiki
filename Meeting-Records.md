@@ -74,17 +74,17 @@ The team met with the client from MF Technologies around once a fortnight to giv
 
 A summary of each client meeting is as follows, see minutes for further detail:
 
-- 01/05/19 - Introduction to MF Technology and project requirement gathering 
-- 03/05/19 - Verify requirements and discuss initial ideas 
-- 03/06/19 - Discuss progress and troubleshoot machine learning algorithm 
-- 07/06/19 - Refine sensor processing firmware and discuss leaflet and poster for hackbooth 
-- 12/06/19 - Demonstrate device before hackbooth 
-- 26/06/19 - Handover project 
+- 01.05.19 - Introduction to MF Technology and project requirement gathering 
+- 03.05.19 - Verify requirements and discuss initial ideas 
+- 03.06.19 - Discuss progress and troubleshoot machine learning algorithm 
+- 07.06.19 - Refine sensor processing firmware and discuss leaflet and poster for hackbooth 
+- 12.06.19 - Demonstrate device before hackbooth 
+- 26.06.19 - Handover project 
 
 
 ## Supervisor
 
-A meeting was held with the supervisor on 07/05/19 to discuss project requirements and ask for advice about completing each aspect of the project. Due to logistic reasons, no further meetings were held but contact was maintained over email to obtain feedback about our hackbooth material.
+A meeting was held with the supervisor on 07.05.19 to discuss project requirements and ask for advice about completing each aspect of the project. Due to logistic reasons, no further meetings were held but contact was maintained over email to obtain feedback about our hackbooth material.
 
 
 ## Project Gantt Chart
