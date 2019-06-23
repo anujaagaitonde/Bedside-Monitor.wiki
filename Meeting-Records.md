@@ -3,35 +3,39 @@
   * [Team](#team)
   * [Client](#client)
   * [Supervisor](#supervisor)
-- [Client Meetings | Minutes](#client-meetings---minutes)
-  * [01.05.19 | Introduction to client - MF Technologies - Miguel Hernandez](#010519---introduction-to-client---mf-technologies---miguel-hernandez)
+- [Client Meetings | Minutes](#client-meetings--minutes)
+  * [01.05.19 | Introduction to the client, Miguel Hernandez, representing MF Technologies](#010519--introduction-to-the-client-miguel-hernandez-representing-mf-technologies)
+    + [Participants](#participants)
     + [Project aims](#project-aims)
     + [Drawbacks](#drawbacks)
     + [Potential options](#potential-options)
     + [Discussion Notes](#discussion-notes)
     + [Action Items](#action-items)
-  * [01.05.19 | Discuss three potential project options](#010519---discuss-three-potential-project-options)
+  * [03.05.19 | Discuss three potential project options](#030519--discuss-three-potential-project-options)
+    + [Participants](#participants-1)
     + [1. Raspberry Pi with Intel Movidius Neural Compute Stick](#1-raspberry-pi-with-intel-movidius-neural-compute-stick)
       - [Background](#background)
       - [Pros](#pros)
       - [Cons](#cons)
-    + [2. Cheap, Wi-Fi enabled MCU (ESP32?) or RPi Zero with a LCD screen](#2-cheap--wi-fi-enabled-mcu--esp32---or-rpi-zero-with-a-lcd-screen)
+    + [2. Cheap, Wi-Fi enabled MCU (ESP32?) or RPi Zero with a LCD screen](#2-cheap-wi-fi-enabled-mcu-esp32-or-rpi-zero-with-a-lcd-screen)
       - [Background](#background-1)
       - [Pros](#pros-1)
       - [Cons](#cons-1)
-    + [3. Cheap, Wi-Fi enabled Microcontroller with Smartphone App](#3-cheap--wi-fi-enabled-microcontroller-with-smartphone-app)
+    + [3. Cheap, Wi-Fi enabled Microcontroller with Smartphone App](#3-cheap-wi-fi-enabled-microcontroller-with-smartphone-app)
       - [Pros](#pros-2)
       - [Cons](#cons-2)
     + [Feedback](#feedback)
     + [Action Items](#action-items-1)
   * [03.06.19](#030619)
+    + [Participants](#participants-2)
     + [Progress](#progress)
-    + [Miguel's Proposals and Requests](#miguel-s-proposals-and-requests)
+    + [Miguel's Proposals and Requests](#miguels-proposals-and-requests)
     + [Important Dates](#important-dates)
     + [Action Items](#action-items-2)
   * [07.06.19](#070619)
+    + [Participants](#participants-3)
     + [Signal Processing](#signal-processing)
-      - [Miguel’s Suggestions](#miguel-s-suggestions)
+      - [Miguel’s Suggestions](#miguels-suggestions)
     + [Discussion Notes](#discussion-notes-1)
     + [Action Items](#action-items-3)
       - [Omar and Gasim](#omar-and-gasim)
@@ -39,8 +43,9 @@
       - [Prithvi](#prithvi)
       - [Anuja](#anuja)
       - [Yasmin](#yasmin)
-- [Supervisor Meeting | Minutes](#supervisor-meeting---minutes)
+- [Supervisor Meeting | Minutes](#supervisor-meeting--minutes)
   * [07.05.19](#070519)
+    + [Participants](#participants-4)
     + [Discussion Notes](#discussion-notes-2)
     + [Action Items](#action-items-4)
 
@@ -89,7 +94,12 @@ A meeting was held with the supervisor on 07/05/19 to discuss project requiremen
 # Client Meetings | Minutes
 
 
-## 01.05.19 | Introduction to client - MF Technologies - Miguel Hernandez
+## 01.05.19 | Introduction to the client, Miguel Hernandez, representing MF Technologies
+
+
+### Participants
+
+Anuja G., Dayan G., Ed, Gasim G., Miguel H., Omar M., Prithvi M., Yasmin B.
 
 
 ### Project aims
@@ -136,7 +146,12 @@ A meeting was held with the supervisor on 07/05/19 to discuss project requiremen
 
 
 
-## 01.05.19 | Discuss three potential project options
+## 03.05.19 | Discuss three potential project options
+
+
+### Participants
+
+Anuja G., Dayan G., Gasim G., Miguel H., Omar M., Prithvi M., Yasmin B.
 
 
 ### 1. Raspberry Pi with Intel Movidius Neural Compute Stick
@@ -222,6 +237,11 @@ Note: options 2 and 3 could be combined, giving people one of the options depend
 ## 03.06.19
 
 
+### Participants
+
+Anuja G., Dayan G., Miguel H., Omar M., Prithvi M., Yasmin B.
+
+
 ### Progress
 
 - Webapp completed 
@@ -260,6 +280,11 @@ Note: options 2 and 3 could be combined, giving people one of the options depend
 
 
 ## 07.06.19
+
+
+### Participants
+
+Gasim G., Miguel H., Omar M., Prithvi M., Yasmin B.
 
 
 ### Signal Processing
@@ -327,6 +352,11 @@ Running into problems with ECG filtering and SpO2 / respiration derivation
 
 
 ## 07.05.19
+
+
+### Participants
+
+Anuja G., Dayan G., Gasim G., Omar M., Prithvi M., Tim C., Yasmin B.
 
 
 ### Discussion Notes
