@@ -415,14 +415,14 @@ Anuja G., Dayan G., Gasim G., Omar M., Prithvi M., Tim C., Yasmin B.
 
 - ECG and respiration, PPG and temperature sensors ordered
 - PhysioNet contains open source ECG data to train / test machine learning algorithms
-- Discuss lead time to produce PCB, should be possible in this time frame but still unlikely
-- Ask if there are sensors available from the university (have to research and buy from our budget)
+- Discuss lead time to produce PCB - should be possible in this time frame but still unlikely
+- Ask if there are sensors available from the university - have to research and buy from our budget
 - Ask how to get reimbursed for components bought privately
 
 
 ### Action Items
 
-- Look into Physionet 
+- Look into PhysioNet 
 - Wait for and test sensors 
 - Look into algorithms for deriving other signals 
 - Start producing webapp in the meantime whilst waiting for sensors 
