@@ -1,7 +1,7 @@
 # Contents:
-* [What you will need](#What you will need)
+* [What you will need](#What-you-will-need)
 * [Assembly](#Assembly)
-* [Installing software onto Raspberry Pi](#Installing software onto Raspberry Pi)
+* [Installing software onto Raspberry Pi](#Installing-software-onto-Raspberry-Pi)
 ## What you will need:
 
 * Raspberry pi 3B/B+/A+
