@@ -23,14 +23,14 @@ Purpose : The view of all patients
 Technologies used : HTML , SASS, JavaScript
 Libraries used: Firebase JavaScript SDK
 
-![Patient Dashboard](https://ibb.co/vX4TtV3.image.png)
+![Patient Dashboard](https://i.ibb.co/TWM7CY4/image.png)
 
 ### live_patient.html
 
 Purpose : See the live signals being streamed from the LifeLine Monitor
 Technologies used : HTML , SASS, JavaScript
 Libraries used: Firebase JavaScript SDK, Chart.js 
-![Live Patient](https://ibb.co/JRDw2df/image.png)
+![Live Patient](https://i.ibb.co/BV05jPX/image.png)
 
 ### patient_history.html
 
