@@ -1,4 +1,7 @@
-
+# Contents:
+* [What you will need](#What you will need)
+* [Assembly](#Assembly)
+* [Installing software onto Raspberry Pi](#Installing software onto Raspberry Pi)
 ## What you will need:
 
 * Raspberry pi 3B/B+/A+
@@ -10,7 +13,7 @@
 * 8x m3 x 6
 * 2 x Female to Female cables
 * Phillips head screwdriver
-* Keyboard needed for Initialisation if using blank Micro-SD
+* Keyboard needed for Initialisation \
 
 ## Assembly:
 
@@ -45,7 +48,7 @@ river
 
 ![Picture8](https://user-images.githubusercontent.com/47671038/60024877-81e16480-9690-11e9-9413-fdce279c249c.png)
 
-## Installing software onto blank Micro-SD:
+## Installing software onto Raspberry Pi
 
 1. Follow the Raspberry Pi instructions to install Raspbian onto the Micro-SD
 2. For initialisation plug in a USB keyboard to the raspberry using the exposed USB port
