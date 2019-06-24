@@ -1,4 +1,4 @@
-# Table of Contents
+# Contents
 - [Overview](#overview)
   * [Team](#team)
   * [Client](#client)
@@ -347,7 +347,7 @@ Running into problems with ECG filtering and SpO2 / respiration derivation
 #### Miguel’s Suggestions
 
 - ECG: look into cubic interpolation and R2R intervals 
-- SPo2: We have IR and red waveforms - Apply a moving average filter (moving window of 50 values), Median Filter or Stafiscy galoscy filter 
+- SpO2: We have IR and red waveforms - Apply a moving average filter (moving window of 50 values), Median Filter or Stafiscy galoscy filter 
 
 
 ### Discussion Notes
