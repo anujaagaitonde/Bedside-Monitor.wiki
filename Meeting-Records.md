@@ -25,7 +25,7 @@
     + [3. Cheap, Wi-Fi enabled Microcontroller with Smartphone App](#3-cheap-wi-fi-enabled-microcontroller-with-smartphone-app)
       - [Pros](#pros-2)
       - [Cons](#cons-2)
-    + [Feedback](#feedback)
+    + [Client Feedback](#client-feedback)
     + [Action Items](#action-items-1)
   * [03.06.19](#030619)
     + [Participants](#participants-2)
@@ -84,7 +84,7 @@ A summary of each client meeting is as follows, see minutes for further detail:
 
 ## Supervisor
 
-A meeting was held with the supervisor on 07.05.19 to discuss project requirements and ask for advice about completing each aspect of the project. Due to logistic reasons, no further meetings were held but contact was maintained over email to obtain feedback about our hackbooth material.
+A meeting was held with the supervisor on 07.05.19 to discuss project requirements and ask for advice about completing each aspect of the project. Due to logistic reasons, no further meetings were held but contact was maintained over email to obtain feedback on our hackbooth material.
 
 
 ## Project Gantt Chart
@@ -271,7 +271,7 @@ Detects and displays vital signs (ECG, PPG, temperature and respiration) but doe
 Note: options 2 and 3 could be combined, giving people one of the options depending on if they have a smartphone
 
 
-### Feedback
+### Client Feedback
 
 - Option 1 is preferred, but can be combined with option 2 to give an optional screen 
 - Assume internet connectivity is a given 
