@@ -28,9 +28,9 @@ Libraries used: Firebase JavaScript SDK .
 ### live_patient.html
 
 Purpose : See the live signals being streamed from the LifeLine Monitor . 
-Technologies used : HTML , SASS, JavaScript .   
-Libraries used: Firebase JavaScript SDK, Chart.js .     
-![Live Patient](https://i.ibb.co/BV05jPX/image.png) . 
+Technologies used : HTML , SASS, JavaScript .     
+Libraries used: Firebase JavaScript SDK, Chart.js .       
+![Live Patient](https://i.ibb.co/BV05jPX/image.png) .   
 
 ### patient_history.html
 
