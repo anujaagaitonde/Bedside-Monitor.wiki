@@ -19,36 +19,36 @@ The website was written in HTML, CSS and JavaScript. The backend for the web app
 
 ### all_patient_dashboard.html 
 
-Purpose : The view of all patients
-Technologies used : HTML , SASS, JavaScript
-Libraries used: Firebase JavaScript SDK
+Purpose : The view of all patients . 
+Technologies used : HTML , SASS, JavaScript . 
+Libraries used: Firebase JavaScript SDK . 
 
 ![Patient Dashboard](https://i.ibb.co/TWM7CY4/image.png)
 
 ### live_patient.html
 
-Purpose : See the live signals being streamed from the LifeLine Monitor
-Technologies used : HTML , SASS, JavaScript
-Libraries used: Firebase JavaScript SDK, Chart.js 
+Purpose : See the live signals being streamed from the LifeLine Monitor . 
+Technologies used : HTML , SASS, JavaScript . 
+Libraries used: Firebase JavaScript SDK, Chart.js .   
 ![Live Patient](https://i.ibb.co/BV05jPX/image.png)
 
 ### patient_history.html
 
 Purpose : See the times at which there was a critical event, and see what the vital signs looked like at that point in time. 
-Technologies used : HTML , SASS, JavaScript
-Libraries used: Firebase JavaScript SDK, dygraphs
+Technologies used : HTML , SASS, JavaScript . 
+Libraries used: Firebase JavaScript SDK, dygraphs . 
 ![Patient History](https://i.ibb.co/1QnsV2c/image.png)
 
 ### new_patient.html 
 
-Purpose : A form to add new patients to the system upon dispatch of a LifeLine device 
-Technologies used : HTML , SASS, JavaScript
-Libraries used: Firebase Auth JavaScript SDK
+Purpose : A form to add new patients to the system upon dispatch of a LifeLine device . 
+Technologies used : HTML , SASS, JavaScript . 
+Libraries used: Firebase Auth JavaScript SDK . 
 
 
 ###login.html and signup.html
 
-Purpose : Login/signup page for the doctors to view their patients 
-Technologies used : HTML , SASS, JavaScript
-Libraries used: Firebase Auth JavaScript SDK
+Purpose : Login/signup page for the doctors to view their patients .   
+Technologies used : HTML , SASS, JavaScript . 
+Libraries used: Firebase Auth JavaScript SDK . 
 
