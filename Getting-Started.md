@@ -96,15 +96,15 @@ Attach Desired Sensors to their respective 3.5mm jack sockets
 
 4. Navigate to the raspberry pi folder of the cloned repository using the following command: 
 
-   `Cd Bedside-Monitor/picode`
+   `cd Bedside-Monitor/picode`
 
 5. Run the setup script to install the required Libraries using the following command: 
 
-   `Python3 setup.py`
+   `python3 setup.py`
 
 6. Reboot the device using the following command and the device should now run from boot: 
 
-   `Sudo reboot`
+   `sudo reboot`
 
 
 
