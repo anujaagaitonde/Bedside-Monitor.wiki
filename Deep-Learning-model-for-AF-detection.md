@@ -38,37 +38,37 @@ Building single TensorFlow model file config:  model\_name: saved\_model model\_
 
 2019-06-21 19:03:52.381596: I tensorflow\_serving/model\_servers/server\_core.cc:461] Adding/updating models.
 
-**2019-06-21 19:03:52.381688: I tensorflow\_serving/model\_servers/server\_core.cc:558]  (Re-)adding model: saved\_model**
+2019-06-21 19:03:52.381688: I tensorflow\_serving/model\_servers/server\_core.cc:558]  (Re-)adding model: saved\_model
 
-**2019-06-21 19:03:52.484130: I tensorflow\_serving/core/basic\_manager.cc:739] Successfully reserved resources to load servable {name: saved\_model version: 1560367274}**
+2019-06-21 19:03:52.484130: I tensorflow\_serving/core/basic\_manager.cc:739] Successfully reserved resources to load servable {name: saved\_model version: 1560367274}
 
-**2019-06-21 19:03:52.484238: I tensorflow\_serving/core/loader\_harness.cc:66] Approving load for servable version {name: saved\_model version: 1560367274}**
+2019-06-21 19:03:52.484238: I tensorflow\_serving/core/loader\_harness.cc:66] Approving load for servable version {name: saved\_model version: 1560367274}
 
-**2019-06-21 19:03:52.484282: I tensorflow\_serving/core/loader\_harness.cc:74] Loading servable version {name: saved\_model version: 1560367274}**
+2019-06-21 19:03:52.484282: I tensorflow\_serving/core/loader\_harness.cc:74] Loading servable version {name: saved\_model version: 1560367274}
 
-**2019-06-21 19:03:52.484359: I external/org\_tensorflow/tensorflow/contrib/session\_bundle/bundle\_shim.cc:363] Attempting to load native SavedModelBundle in bundle-shim from: /models/saved\_model/1560367274** Log: **2019-06-21 19:03:52.380612: I tensorflow\_serving/model\_servers/server.cc:82]**
+2019-06-21 19:03:52.484359: I external/org\_tensorflow/tensorflow/contrib/session\_bundle/bundle\_shim.cc:363] Attempting to load native SavedModelBundle in bundle-shim from: /models/saved\_model/1560367274** Log: **2019-06-21 19:03:52.380612: I tensorflow\_serving/model\_servers/server.cc:82]
 
-**2019-06-21 19:03:52.484420: I external/org\_tensorflow/tensorflow/cc/saved\_model/reader.cc:31] Reading SavedModel from: /models/saved\_model/1560367274**
+2019-06-21 19:03:52.484420: I external/org\_tensorflow/tensorflow/cc/saved\_model/reader.cc:31] Reading SavedModel from: /models/saved\_model/1560367274
 
-**2019-06-21 19:03:52.521045: I external/org\_tensorflow/tensorflow/cc/saved\_model/reader.cc:54] Reading meta graph with tags { serve }**
+2019-06-21 19:03:52.521045: I external/org\_tensorflow/tensorflow/cc/saved\_model/reader.cc:54] Reading meta graph with tags { serve }
 
-**2019-06-21 19:03:52.588296: I external/org\_tensorflow/tensorflow/core/platform/cpu\_feature\_guard.cc:141] Your CPU supports instructions that this TensorFlow binary was not compiled to use: AVX2 FMA**
+2019-06-21 19:03:52.588296: I external/org\_tensorflow/tensorflow/core/platform/cpu\_feature\_guard.cc:141] Your CPU supports instructions that this TensorFlow binary was not compiled to use: AVX2 FMA
 
-**2019-06-21 19:03:52.655088: I external/org\_tensorflow/tensorflow/cc/saved\_model/loader.cc:182] Restoring SavedModel bundle.**
+2019-06-21 19:03:52.655088: I external/org\_tensorflow/tensorflow/cc/saved\_model/loader.cc:182] Restoring SavedModel bundle.
 
-**2019-06-21 19:03:55.821488: I external/org\_tensorflow/tensorflow/cc/saved\_model/loader.cc:132] Running initialization op on SavedModel bundle.**
+2019-06-21 19:03:55.821488: I external/org\_tensorflow/tensorflow/cc/saved\_model/loader.cc:132] Running initialization op on SavedModel bundle.
 
-**2019-06-21 19:03:55.863987: I external/org\_tensorflow/tensorflow/cc/saved\_model/loader.cc:285] SavedModel load for tags { serve }; Status: success. Took 3379554 microseconds.**
+2019-06-21 19:03:55.863987: I external/org\_tensorflow/tensorflow/cc/saved\_model/loader.cc:285] SavedModel load for tags { serve }; Status: success. Took 3379554 microseconds.
 
-**2019-06-21 19:03:55.864121: I tensorflow\_serving/servables/tensorflow/saved\_model\_warmup.cc:101] No warmup data file found at /models/saved\_model/1560367274/assets.extra/tf\_serving\_warmup\_requests**
+2019-06-21 19:03:55.864121: I tensorflow\_serving/servables/tensorflow/saved\_model\_warmup.cc:101] No warmup data file found at /models/saved\_model/1560367274/assets.extra/tf\_serving\_warmup\_requests
 
-**2019-06-21 19:03:55.864409: I tensorflow\_serving/core/loader\_harness.cc:86] Successfully loaded servable version {name: saved\_model version: 1560367274}**
+2019-06-21 19:03:55.864409: I tensorflow\_serving/core/loader\_harness.cc:86] Successfully loaded servable version {name: saved\_model version: 1560367274}
 
-**2019-06-21 19:03:55.869758: I tensorflow\_serving/model\_servers/server.cc:313] Running gRPC ModelServer at 0.0.0.0:8500 ...**
+2019-06-21 19:03:55.869758: I tensorflow\_serving/model\_servers/server.cc:313] Running gRPC ModelServer at 0.0.0.0:8500 ...
 
-**2019-06-21 19:03:55.873354: I tensorflow\_serving/model\_servers/server.cc:333] Exporting HTTP/REST API at:localhost:8501 ...**
+2019-06-21 19:03:55.873354: I tensorflow\_serving/model\_servers/server.cc:333] Exporting HTTP/REST API at:localhost:8501 ...
 
-**[evhttp\_server.cc : 237] RAW: Entering the event loop ...**
+[evhttp\_server.cc : 237] RAW: Entering the event loop ...
 
 ``` 
 
