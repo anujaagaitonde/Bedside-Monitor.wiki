@@ -34,9 +34,9 @@ In order to create the particular model on TensorFlow, the TensorFlow Estimator 
 
 Once the model was refined ( an accuracy of 0.75 and AUC score of 0.81) and met the criteria the team had set in the beginning, the model needed to be served online so that it could be accessed by a user anywhere in the world. This was done by creating a docker image of the running model and then serving this onto an Azure container instance ( [http://52.230.224.161:8501/v1/models/saved\_model:predict](http://52.230.224.161:8501/v1/models/saved_model:predict))
 ``` 
-**Building single TensorFlow model file config:  model\_name: saved\_model model\_base\_path: /models/saved\_model**
+Building single TensorFlow model file config:  model\_name: saved\_model model\_base\_path: /models/saved\_model
 
-**2019-06-21 19:03:52.381596: I tensorflow\_serving/model\_servers/server\_core.cc:461] Adding/updating models.**
+2019-06-21 19:03:52.381596: I tensorflow\_serving/model\_servers/server\_core.cc:461] Adding/updating models.
 
 **2019-06-21 19:03:52.381688: I tensorflow\_serving/model\_servers/server\_core.cc:558]  (Re-)adding model: saved\_model**
 
