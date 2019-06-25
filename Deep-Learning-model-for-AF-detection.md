@@ -22,7 +22,7 @@ The dataset used in the training of the below deep learning model was a dataset 
 - O = Other Rhythms
 - ~ = Noisy data
 
-INSERT IMAGE
+<img width="1191" alt="Screen Shot 2019-06-25 at 23 24 26" src="https://user-images.githubusercontent.com/37315285/60138385-08d23200-97a2-11e9-8746-37bf4b46dbf5.png">
 
 In order to further develop the model, creation of new data from the current dataset by utilising the combination of 2 neural networks ( one to create the new data and the other to verify if the created dataset was accurate or not) however given this is medical data, this may not output the most optimal solution. Therefore, another method would be to obtain data from other clinically approved datasets and use it for online training.
 
