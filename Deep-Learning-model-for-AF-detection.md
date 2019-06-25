@@ -40,6 +40,8 @@ For the model creation, a ResNet model structure was created initially. A ResNet
 In order to create the particular model on TensorFlow, the TensorFlow Estimator Object API was utilised. By dividing the object into training, evaluation and prediction, the model could be initialised, trained and evaluated.
 
 Once the model was refined ( an accuracy of 0.75 and AUC score of 0.81) and met the criteria the team had set in the beginning, the model needed to be served online so that it could be accessed by a user anywhere in the world. This was done by creating a docker image of the running model and then serving this onto an Azure container instance ( [http://52.230.224.161:8501/v1/models/saved\_model:predict](http://52.230.224.161:8501/v1/models/saved_model:predict))
+
+Log of docker container on Azure showing proper functionality:
 ``` 
 Building single TensorFlow model file config:  model\_name: saved\_model model\_base\_path: /models/saved\_model
 
@@ -80,3 +82,12 @@ Building single TensorFlow model file config:  model\_name: saved\_model model\_
 ``` 
 
 With the new served model, by running the script\_final.py script, the user can conduct real time prediction of the patient&#39;s ECG recordings.
+
+<img width="1267" alt="image" src="https://user-images.githubusercontent.com/37315285/60138587-d5dc6e00-97a2-11e9-846b-5b5f603a87cf.png">
+Output: Patient has AF 
+
+<img width="1254" alt="Screen Shot 2019-06-19 at 15 13 27" src="https://user-images.githubusercontent.com/37315285/60138624-eee51f00-97a2-11e9-84de-f125ccfa64d3.png">
+Output: Patient has a normal heartbeat 
+
+<img width="1251" alt="Screen Shot 2019-06-19 at 15 13 44" src="https://user-images.githubusercontent.com/37315285/60138653-0ae8c080-97a3-11e9-833c-19b49d1ffa52.png">
+Prediction from data obtained from Lifeline's sensors
