@@ -41,14 +41,14 @@ Libraries used: Firebase JavaScript SDK, dygraphs .
 
 ### new_patient.html 
 
-Purpose : A form to add new patients to the system upon dispatch of a LifeLine device . 
-Technologies used : HTML , SASS, JavaScript . 
-Libraries used: Firebase Auth JavaScript SDK . 
+Purpose : A form to add new patients to the system upon dispatch of a LifeLine device .   
+Technologies used : HTML , SASS, JavaScript .   
+Libraries used: Firebase Auth JavaScript SDK .   
 
 
 ###login.html and signup.html
 
-Purpose : Login/signup page for the doctors to view their patients .   
-Technologies used : HTML , SASS, JavaScript . 
-Libraries used: Firebase Auth JavaScript SDK . 
+Purpose : Login/signup page for the doctors to view their patients .     
+Technologies used : HTML , SASS, JavaScript .   
+Libraries used: Firebase Auth JavaScript SDK .   
 
