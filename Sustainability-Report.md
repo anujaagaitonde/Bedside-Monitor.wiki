@@ -1,1 +1,3 @@
-Sustainability considerations.
+For sustainability purposes the whole project has been implemented such that it is extremely modular. All the sensors can be attached and used as per the user’s discretion or what they require to be measured. This means that as the product expands and new sensors are implemented, the user is able to use the same core product and just has to buy the new sensors to attach. 
+
+Another method we tried to implement was to run the entire ML model locally (both training and inference). Currently the training was done on a cloud GPU but by successfully integrating either the Movidius Myriad or Graphcore AI chips, both training and inference can be conducted locally. Given that both chips utilise around 2.5 W, both of them are extremely power efficient and therefore the carbon footprint of our product would drastically reduce.  
