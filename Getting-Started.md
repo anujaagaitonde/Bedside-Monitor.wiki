@@ -87,6 +87,7 @@ Attach desired sensors to their respective 3.5mm jack sockets
 ![Picture8](https://user-images.githubusercontent.com/47671038/60024877-81e16480-9690-11e9-9413-fdce279c249c.png)
 
 ## Installing software onto Raspberry Pi
+To aid in setting up all the software required to run the device the installation and setup has been signifcantly simplified by creating a setup script such that after cloning this repository and navigating to the set up script as instructed below. The setup script will ask the user for the SSID and psk of the WIFI network they would like to connect to after establishing connection to the internet it will install all required libraries if not already installed and configure the programme to run from boot. The raspberry pi must then be rebooted afterwards installation is complete and the device will be fully functional!
 
 1. Follow the Raspberry Pi instructions to install Raspbian onto the Micro SD
 2. For initialisation plug in a USB keyboard to the Raspberry Pi using the exposed USB port
@@ -101,8 +102,9 @@ Attach desired sensors to their respective 3.5mm jack sockets
 5. Run the setup script to install the required libraries using the following command: 
 
    `python3 setup.py`
+6. Input your SSID and psk for the WIFI network you would like the device to connect to as prompted by the setup script:
 
-6. Reboot the device using the following command and the device should now run from boot: 
+7. Reboot the device using the following command and the device should now run from boot: 
 
    `sudo reboot`
 
