@@ -59,5 +59,5 @@ Barnum, H. and Kutzin, J. (1993). Public hospitals in developing countries. Balt
 
 #### Wiki Navigator
 
-| [<-](https://github.com/anujaagaitonde/Bedside-Monitor/wiki) | **Innovation** | [->](https://github.com/anujaagaitonde/Bedside-Monitor/wiki/Meeting-Records) |
+| [←](https://github.com/anujaagaitonde/Bedside-Monitor/wiki) | **Innovation** | [→](https://github.com/anujaagaitonde/Bedside-Monitor/wiki/Meeting-Records) |
 |:----------|:----------:|----------:|
