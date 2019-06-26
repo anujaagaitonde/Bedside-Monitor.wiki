@@ -1,11 +1,11 @@
 # Contents
-* [Concept](##Concept)
-** [Initial Design Choices](###Initial-Design-Choices)
-** [Sensor Selection](####Sensor-Selection)
-* [Implementation and Build](##Implementation and Build)
-** [Modular Sensor Interface](###Modular-Sensor-Interface)
-** [Modular Software Design](###Modular-Software-Design)
-** [Scope for Improvement](###Scope-for-Improvement)
+- [Concept](#Concept)
+   ** [Initial Design Choices](#Initial-Design-Choices)
+   ** [Sensor Selection](#Sensor-Selection)
+- [Implementation and Build](#Implementation and Build)
+   ** [Modular Sensor Interface](#Modular-Sensor-Interface)
+   ** [Modular Software Design](#Modular-Software-Design)
+   ** [Scope for Improvement](#Scope-for-Improvement)
 
 
 # Product Design History-Firmware
