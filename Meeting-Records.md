@@ -5,7 +5,7 @@
   * [Supervisor](#supervisor)
   * [Project Gantt Chart](#project-gantt-chart)
 - [Client Meetings | Minutes](#client-meetings--minutes)
-  * [01.05.19 | Introduction to the client, Miguel Hernandez, representing MF Technologies](#010519--introduction-to-the-client-miguel-hernandez-representing-mf-technologies)
+  * [01.05.19 | Introduction to the client, Miguel Hernandez, representing MF Technology](#010519--introduction-to-the-client-miguel-hernandez-representing-mf-technology)
   * [03.05.19 | Discuss three potential project options](#030519--discuss-three-potential-project-options)
   * [03.06.19](#030619)
   * [07.06.19](#070619)
@@ -20,7 +20,7 @@
 
 # Overview
 
-Meetings were used over the course of the project to discuss project requirements and overall progress, make decisions and allocate tasks to each team member. Throughout the project, meetings were held as a team, with MF Technologies (the client) and with Tim Constandinou (the academic supervisor).
+Meetings were used over the course of the project to discuss project requirements and overall progress, make decisions and allocate tasks to each team member. Throughout the project, meetings were held as a team, with MF Technology (the client) and with Tim Constandinou (the academic supervisor).
 
 
 ## Team
@@ -32,7 +32,7 @@ In addition to meetings, a Facebook group was formed to allow communication betw
 
 ## Client
 
-The team met with the client from MF Technologies around once a fortnight to give progress updates, gather requirements and ask for technical advice. The first meeting was held in person, and all subsequent meetings were held over a video call platform. Away from meetings, regular contact was made over email.
+The team met with the client from MF Technology around once a fortnight to give progress updates, gather requirements and ask for technical advice. The first meeting was held in person, and all subsequent meetings were held over a video call platform. Away from meetings, regular contact was made over email.
 
 A summary of each client meeting is as follows, see minutes for further detail:
 
@@ -108,7 +108,7 @@ A meeting was held with the supervisor on 07.05.19 to discuss project requiremen
 # Client Meetings | Minutes
 
 
-## 01.05.19 | Introduction to the client, Miguel Hernandez, representing MF Technologies
+## 01.05.19 | Introduction to the client, Miguel Hernandez, representing MF Technology
 
 
 ### Participants
