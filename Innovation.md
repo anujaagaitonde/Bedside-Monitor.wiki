@@ -50,3 +50,14 @@ Clifford, G. (2009). Medical Technologies for the Developing World (Special Topi
 #### [2]
 
 Barnum, H. and Kutzin, J. (1993). Public hospitals in developing countries. Baltimore: The Johns Hopkins University Press, pp.108-109. Available at: http://documents.worldbank.org/curated/en/919871468740383421/pdf/multi0page.pdf [Accessed 23 Jun. 2019].
+
+
+
+***
+
+
+
+#### Wiki Navigator
+
+| [<-](#https://github.com/anujaagaitonde/Bedside-Monitor/wiki) | **Innovation** | [->](https://github.com/anujaagaitonde/Bedside-Monitor/wiki/Meeting-Records) |
+|:----------|:----------:|----------:|
