@@ -1,5 +1,3 @@
-Detailed account of the design considerations made as well as a bills of materials for both the project and product.
-
 # Documentation - Product Design History
 
 ## Design History
