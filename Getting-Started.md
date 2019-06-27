@@ -15,7 +15,7 @@
 * 16GB+ Micro SD card
 * [Assembled Lifeline HAT](https://github.com/anujaagaitonde/Bedside-Monitor/tree/master/Hardware/Raspberry%20Pi%20Hat)
 * Raspberry Pi 7-inch screen + screen ribbon cable
-* 3D printed casing and laser cut cover
+* [3D printed casing and laser cut cover](https://github.com/anujaagaitonde/Bedside-Monitor/tree/master/Hardware/3D%20Printed%20Case)
 * 4x m2.5 x 20
 * 8x m3 x 6
 * 2 x female to female cables
