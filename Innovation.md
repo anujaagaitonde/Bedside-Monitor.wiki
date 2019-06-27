@@ -31,12 +31,12 @@ Currently, widely available remote patient monitors offer fewer and poorer vital
 Designed for hospitals that are likely experiencing strains on their resources, LifeLine's modular design offers them the flexibility they need, while maintaining a simple administrator and user experience.
 
 
-## Cost Flexibility
+### Cost Flexibility
 
 In order to make a useful remote patient monitor available at an even lower cost, the LifeLine touchscreen was made optional and an external USB-connected Intel Neural Compute Stick (NCS) was selected to power offline arrhythmia detection, bringing the monitor’s production cost down to £44 for the base model. If unequipped with an NCS, LifeLine monitors will be able to receive arrhythmia predictions when they are connected to the internet, as the product's ECG signal classifier is hosted online reliably on Microsoft Azure. However, as the classifier is also installed in all LifeLine monitors, simply plugging-in the NCS should stop online and begin offline predictions. This allows hospitals to purchase a number of NCSs and distribute them on a case-by-case basis. This is beneficial as a stable internet connection is not always available in LifeLine’s target countries, therefore hospitals caring for a patient with a higher risk of arrhythmias may prefer to circumvent the need for an internet connection to guarantee real-time predictions for their patients. Offering different configurations at a lower price point will allow some hospitals the opportunity to cut costs on features that they may not require, and others compromise on features if their budgets do not allow for the full spec LifeLine. Ultimately, this widens LifeLine’s market in developing countries.
 
 
-## Resource Flexibility
+### Resource Flexibility
 
 Unlike currently available remote patient monitors, LifeLine was designed to provide a simple plug-and-play setup for its sensors, as with the NCS. The code written to collect readings from each sensor, process them for each vital sign and upload the data to the online database has been split into different processes. Furthermore, a NoSQL database has been deployed, easily allowing variability in the structure of readings being uploaded. As such, the monitor can function with any arrangement of sensors connected, without the need for any prior setup. This flexibility provides hospitals the opportunity to distribute certain sensors on a case-by-case basis in order to use their resources more appropriately and efficiently[<sup>[2]</sup>](#2), at no extra effort from the staff issuing the devices or the users. 
 
