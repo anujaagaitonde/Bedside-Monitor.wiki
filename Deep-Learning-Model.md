@@ -103,7 +103,7 @@ Building single TensorFlow model file config:  model\_name: saved\_model model\_
 
 ## Sample Outputs
 
-Three sample outputs of the model served online are provided below. The sample outputs were generated using the following linked file [`script_final.py`](https://github.com/anujaagaitonde/Bedside-Monitor/blob/master/lifeline_ML/script_final.py).
+Three sample outputs of the model served online are provided below. The sample outputs were generated using the following linked python file [`script_final.py`](https://github.com/anujaagaitonde/Bedside-Monitor/blob/master/lifeline_ML/script_final.py).
 
 
 ### Atrial Fibrilation (AF) Input (CinCC 2017 Dataset)
